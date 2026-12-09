@@ -19,6 +19,7 @@ let package = Package(
         .target(
             name: "ASCII",
             swiftSettings: [
+                .enableExperimentalFeature("Lifetimes"),
                 .treatWarning("EmbeddedRestrictions", as: .error)
             ]),
         .testTarget(
